@@ -90,7 +90,6 @@ def generate_cloud_json_response(prompt: str, model: str) -> dict:
     
     config = types.GenerateContentConfig(
         temperature=OLLAMA_TEMPERATURE,
-        thinking_config=types.ThinkingConfig(include_thoughts=True),
         response_mime_type="application/json"
     )
     
