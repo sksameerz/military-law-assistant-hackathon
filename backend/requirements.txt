@@ -1,0 +1,24 @@
+# --- Core Framework ---
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+
+# --- Gemma 4 & AI Agents ---
+google-genai
+langgraph
+langchain-core
+sentence-transformers
+torch
+numpy
+
+# --- Retrieval & RAG ---
+PyMuPDF
+scikit-learn
+scipy
+
+# --- Reporting & Vision ---
+reportlab
+pillow
+fpdf2
